@@ -1,0 +1,11 @@
+# Rust
+
+target/
+
+
+# Editor (vim, emacs)
+*.swp
+*.swo
+*~
+.\#*
+\#*\#
